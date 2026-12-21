@@ -11,6 +11,7 @@ ThisBuild / updateOptions := updateOptions.value.withLatestSnapshots(false)
 // GHA configuration
 ThisBuild / tlCiReleaseBranches := Seq("main")
 ThisBuild / tlCiScalafmtCheck := true
+ThisBuild / githubWorkflowOSes := Seq("ubuntu-24.04")
 ThisBuild / mergifyStewardConfig :=
   Some(MergifyStewardConfig(author = "typelevel-steward[bot]", mergeMinors = true))
 
